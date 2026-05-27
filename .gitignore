@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.whl
+
+# 环境
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 缓存 / 数据
+.mimo/
+.pytest_cache/
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
